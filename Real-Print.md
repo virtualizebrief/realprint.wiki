@@ -1,4 +1,3 @@
-# Real Print
 Enterprise print solutions taylored to Citrix Virtual Apps & Desktops and can be implemented in any print solution seeking to manage network printers.
 
 ### Agent for endpoints
